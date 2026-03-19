@@ -1,0 +1,52 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: white;
+
+}
+.container {
+    display: flex;
+    width: 500px;
+    height: 540px;
+    border: 8px solid black;
+}
+
+.box {
+    border: 8px solid black
+}
+.box-red {
+    width: 300px;
+    height: 70%;
+    background-color: #E63946;
+    border: 8px solid black;
+}
+.box-yellow {
+    float: right;
+    width: 174px;
+    height: 180px;
+    background-color: #F1C40F;
+    border: 8px solid black;
+}
+.box-black {
+    width: 140px;
+    height: 150px;
+    background-color: #000;
+}
+.box-grey {
+    display: flex;
+    width: 83px;
+    height: 378px;
+    border: 8px solid rgb(0, 0, 0);
+    background: #F8F9FA;
+}
+.blue-box {
+    width: 135px;
+    height: 50px;
+    border: 8px solid rgb(0, 0, 0);
+    background: #1D4ED8;
+}
+
+
+
