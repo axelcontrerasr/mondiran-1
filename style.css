@@ -8,43 +8,94 @@ body {
 }
 .container {
     display: flex;
+    flex-wrap:wrap;
     width: 500px;
     height: 540px;
     border: 8px solid black;
+    border-bottom: 15px solid black;
 }
-
+.col1 {
+    display: flex;
+}
+.col2 {
+    display: flex;
+    flex-direction: column;
+}
+.col3 {
+    display: flex;
+}
 .box {
     border: 8px solid black
 }
 .box-red {
-    width: 300px;
-    height: 70%;
+    width: 296.1px;
+    height: 180px;
     background-color: #E63946;
     border: 8px solid black;
+    border-bottom: none;
+}
+.box-red2 {
+    width: 296.1px;
+    height: 181px;
+    background-color: #E63946;
+    border: 8px solid black;
+    border-top: none;
+    border-bottom: 12px solid rgb(0, 0, 0);
 }
 .box-yellow {
-    float: right;
     width: 174px;
     height: 180px;
     background-color: #F1C40F;
-    border: 8px solid black;
+    border-top: 8px solid black;
+    border-left: 8px solid black;
+    border-right: 8px solid black;
+ 
 }
 .box-black {
-    width: 140px;
-    height: 150px;
+    width: 145px;
+    height: 90px;
     background-color: #000;
 }
+.box-black2 {
+    width: 130px;
+    height: 55px;
+    background-color: #000;
+    border: 8px solid rgb(0, 0, 0);
+}
 .box-grey {
-    display: flex;
-    width: 83px;
-    height: 378px;
+    width: 79.4px;
+    height: 165px;
+    border: 8px solid rgb(0, 0, 0);
+    border-top: 13px solid rgb(0, 0, 0);
+    border-bottom: 15px solid rgb(0, 0, 0);
+    background: #dedede;
+}
+.box-white {
+    width: 151px;
+    height: 71px;
+    border: 8px solid rgb(0, 0, 0);
+    background: #F8F9FA;
+    border-bottom: 12px solid black;
+}
+.box-white2 {
+    width: 151px;
+    height: 58px;
     border: 8px solid rgb(0, 0, 0);
     background: #F8F9FA;
 }
-.blue-box {
-    width: 135px;
-    height: 50px;
+.box-grey2 {
+    width: 174px;
+    height: 75px;
     border: 8px solid rgb(0, 0, 0);
+    border-top: 4px solid black;
+    border-bottom: 12px solid black;
+    background: #dedede;
+}
+.box-blue {
+    width: 174px;
+    height: 65px;
+    border: 8px solid rgb(0, 0, 0);
+    border-bottom: 1px solid black;
     background: #1D4ED8;
 }
 
